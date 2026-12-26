@@ -2,9 +2,19 @@
 
 Màn hình nhỏ đặt trên taplo, hắt lên kính lái **mũi tên chỉ đường, khoảng cách tới chỗ rẽ, tên đường, tốc độ và tốc độ cho phép**, lấy từ app VietMap Live trên iPhone qua Bluetooth. Không phải hàn, không phải đấu dây vào xe, không cần biết lập trình.
 
+**Hình thật trên kính lái**, quay trong hầm xe, chưa dán phim HUD nên còn bóng đôi:
+
+![Màn hình chào hắt trên kính lái](images/man-hinh-chao.gif)
+
+<img src="images/anh-that.jpg" alt="Ba màn hình thật trên kính: đồng hồ khi chờ kết nối, màn hình chào, và biển tốc độ khi chưa dẫn đường" width="480">
+
+*Từ trên xuống: đang chờ kết nối, màn hình chào, đã nối nhưng chưa dẫn đường (tốc độ hiện `--`).*
+
+**Khi đang dẫn đường** (hình mô phỏng):
+
 ![Màn hình chỉ đường](images/chi-duong.png)
 
-*Hình mô phỏng, không phải ảnh chụp. Ban ngày nắng gắt hình sẽ mờ hơn nhiều.*
+*Ban ngày nắng gắt hình sẽ mờ hơn nhiều.*
 
 **Các bước:** [1. Mua đồ](#1-mua-đồ) → [2. Nạp phần mềm](#2-nạp-phần-mềm) → [3. Nối iPhone](#3-nối-iphone) → [4. Lắp lên xe](#4-lắp-lên-xe) → [5. Sử dụng](#5-sử-dụng) → [Gặp lỗi](#gặp-lỗi)
 
@@ -102,7 +112,7 @@ Mỗi lần lên xe: cấp điện cho mạch, mở VietMap Live. Nếu HUD cứ
 | App không thấy thiết bị HUD | Chờ vài giây rồi bấm **Thử lại**. Kiểm tra mạch chưa nối với iPhone khác |
 | Trên kính chữ bị ngược | Chạm một nửa màn hình để lật. Nếu giao diện đổi thay vì lật thì chạm nửa kia |
 | Không thấy mũi tên | Bấm **BOOT** tới khi về giao diện 4, và kiểm tra app đang dẫn đường |
-| Tốc độ hiện `--` | Hãy bật dẫn đường. Ngay sau khi đổi tuyến, `--` hiện vài giây là bình thường |
+| Tốc độ hiện `--` | Thường gặp khi chưa dẫn đường. Hãy bật dẫn đường. Ngay sau khi đổi tuyến, `--` hiện vài giây là bình thường |
 | Hình mờ, có bóng đôi | Dán phim HUD. Nắng gắt vẫn có thể mờ, do độ sáng của màn hình có hạn |
 
 Vẫn lỗi: đỗ xe, giữ VietMap Live đang mở, giữ **BOOT** 2 giây rồi chụp màn hình kiểm tra gửi cho người chia sẻ link này. Ảnh có thể chứa một phần dữ liệu dẫn đường.
