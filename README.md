@@ -11,7 +11,7 @@ Màn hình nhỏ đặt trên taplo, hắt lên kính lái **mũi tên chỉ đ�
 > **Đọc trước khi mua**
 > - **Chỉ dùng được với iPhone**, không dùng được với Android.
 > - Cần app **VietMap Live** có mục **Cài đặt > HUD**. Hãy mở app xem có mục này chưa rồi mới mua mạch.
-> - Đây là đồ tự làm, đang thử nghiệm. Phần chỉ đường và biển tốc độ đã chạy trên xe thật; **phần tự tính tốc độ ở bản 8 chưa thử trên xe**. Luôn lấy đồng hồ của xe làm chuẩn.
+> - Đây là đồ tự làm, đang thử nghiệm. Bản 8 đã chạy thử trên một xe thật (chỉ đường, biển tốc độ, tốc độ), chưa thử trên nhiều xe. Luôn lấy đồng hồ của xe làm chuẩn.
 
 ## 1. Mua đồ
 
