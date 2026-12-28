@@ -24,6 +24,7 @@ Khi không dẫn đường, giao diện 4 hiện ngày giờ thay cho mũi tên.
 Giữ nút **BOOT** 2 giây để bật/tắt màn hình kiểm tra: `A` = tốc độ trong gói nhịp, `B` = tốc độ ở gói dẫn đường, trong ngoặc là số thấp nhất..cao nhất từ lúc bật máy, `C` = tốc độ tự tính, `gh` = giới hạn; dưới là 12 byte cuối của từng lệnh app gửi.
 Tốc độ khác 0 mà đứng im quá lâu (gói dẫn đường 10 giây, gói nhịp 30 giây) thì coi là số kẹt, vì app có lúc gửi mãi một số cũ.
 Khi đó, nếu đang dẫn đường, mạch tự tính tốc độ từ quãng đường còn lại (chậm khoảng 2 giây, có thể lệch vài km/h; ngay sau khi đổi tuyến hiện `--` vài giây). Không dẫn đường thì hiện `--`.
+Sau 10 giây liền không có tốc độ dù vẫn nhận gói từ app, HUD nhắc `Mở VietMap để có tốc độ`.
 
 ## Gọi bằng giọng nói
 Không cần chạm. Nói **"Hi ESP"** ("hai, i ét pi"), nghe tiếng tút rồi nói tiếp. Ngừng khoảng 1 giây thì mạch phát lại câu vừa nghe.

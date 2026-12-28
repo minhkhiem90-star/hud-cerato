@@ -55,6 +55,13 @@ static HudData live() {
     Serial.printf("[HUD] mui ten: %d %s\n", (int)turn, why);
   }
   HudData d{s.speed(millis()), -1, -100, 0, s.limit, false};
+  // iPhone tu noi HUD khi VietMap chay nen, nhung co the chua lay GPS: goi van ve ma toc do
+  // khong co hoac dung im. Mach khong tu biet toc do nen nhac mo app. Goi lai sau quang nghi thi dem lai.
+  static uint32_t calledAt = 0, knownAt = 0;
+  const uint32_t ms = millis();
+  if (d.speed >= 0 || ms - calledAt > 1000) knownAt = ms;
+  calledAt = ms;
+  if (ms - knownAt > 10000) d.status = "Mở VietMap để có tốc độ";
   const time_t now = time(nullptr);
   if (vml::plausibleTime((uint32_t)now)) d.utc = now;
   if (s.guiding) {

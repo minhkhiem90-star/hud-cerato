@@ -89,6 +89,14 @@ Chỉ làm một lần, trên bàn, trước khi lắp lên xe.
 
 Mỗi lần lên xe: cấp điện cho mạch, mở VietMap Live. Nếu HUD cứ hiện `Đang chờ VietMap Live`, vào lại **Cài đặt > HUD** trong app để nối.
 
+### Tự mở VietMap Live khi lên xe
+iPhone có thể tự nối HUD khi VietMap Live chạy nền, nhưng app có thể chưa lấy GPS, nên có biển tốc độ mà tốc độ là `--`. Tốc độ do app gửi, mạch không tự đo được. Chỉnh trên iPhone một lần:
+
+1. Trong phần **Cài đặt** của VietMap Live trên iPhone: **Vị trí** chọn **Luôn luôn**, bật **Vị trí chính xác** và **Làm mới ứng dụng trong nền**.
+2. Đừng vuốt tắt hẳn VietMap Live.
+3. Mở app **Phím tắt > Tự động hóa**, tạo mới, chọn **CarPlay** (khi kết nối) hoặc **Bluetooth** (chọn Bluetooth của xe), chọn **Chạy ngay**, rồi thêm hành động **Mở ứng dụng > VietMap Live**. iPhone cần đang mở khóa lúc đó. Không chọn được HUD ở đây, vì HUD không ghép đôi trong Cài đặt Bluetooth.
+
+### Thao tác
 | Thao tác (khi đã đỗ xe) | Tác dụng |
 |---|---|
 | Bấm nút **BOOT**, hoặc chạm một nửa màn hình | Đổi giao diện 1, 2, 3, 4 (**số 4** là giao diện chỉ đường) |
@@ -112,6 +120,7 @@ Mỗi lần lên xe: cấp điện cho mạch, mở VietMap Live. Nếu HUD cứ
 | App không thấy thiết bị HUD | Chờ vài giây rồi bấm **Thử lại**. Kiểm tra mạch chưa nối với iPhone khác |
 | Trên kính chữ bị ngược | Chạm một nửa màn hình để lật. Nếu giao diện đổi thay vì lật thì chạm nửa kia |
 | Không thấy mũi tên | Bấm **BOOT** tới khi về giao diện 4, và kiểm tra app đang dẫn đường |
+| Có biển tốc độ nhưng tốc độ là `--`, mở VietMap Live lên mới chạy, hoặc HUD nhắc `Mở VietMap để có tốc độ` | Mở app lên. Để khỏi phải mở tay, xem [Tự mở VietMap Live khi lên xe](#tự-mở-vietmap-live-khi-lên-xe) |
 | Tốc độ hiện `--` | Thường gặp khi chưa dẫn đường. Hãy bật dẫn đường. Ngay sau khi đổi tuyến, `--` hiện vài giây là bình thường |
 | Hình mờ, có bóng đôi | Dán phim HUD. Nắng gắt vẫn có thể mờ, do độ sáng của màn hình có hạn |
 
